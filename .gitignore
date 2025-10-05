@@ -3,7 +3,7 @@ node_modules/
 .DS_Store
 /dist
 /security-mfa/dist
-/backend/node_modules
+/server/node_modules
 /security-mfa/node_modules
 package-lock.json
 npm-debug.log*
